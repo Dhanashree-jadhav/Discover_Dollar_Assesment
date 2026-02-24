@@ -1,0 +1,16 @@
+## 📸 Screenshots
+
+### ✅ CI/CD Execution
+![CI/CD Success](screenshots/cicd-success.png)
+
+### 🐳 DockerHub Images
+![DockerHub](screenshots/dockerhub-images.png)
+
+### 🌐 Application Running
+![App Running](screenshots/app-running.png)
+
+### 🔁 Nginx Reverse Proxy
+![Nginx](screenshots/nginx-container.png)
+
+### ☁️ EC2 Infrastructure
+![EC2](screenshots/ec2-instance.png)
